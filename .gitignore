@@ -1,0 +1,28 @@
+# Visual Studio, CMake
+.vs/
+out/
+build/
+bench-build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+cmake_install.cmake
+CMakeUserPresets.json
+*.vcxproj*
+*.sln
+*.user
+*.obj
+*.pdb
+*.exe
+*.ilk
+*.lib
+*.dll
+
+# Generated outputs
+imgui.ini
+results/
+Results_*/
+Results_*.zip
+.DS_Store
+Thumbs.db
